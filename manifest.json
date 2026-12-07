@@ -1,0 +1,1 @@
+{"background_color":"#ffffff","description":"Scan a UPI QR code with your camera or an image and pay in one tap.","display":"standalone","icons":[{"sizes":"192x192","src":"icon-192.png","type":"image/png"},{"sizes":"512x512","src":"icon-512.png","type":"image/png"}],"name":"UPI QR Scanner","scope":".","short_name":"UpiScan","start_url":".","theme_color":"#1a7f37"}
